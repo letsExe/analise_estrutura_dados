@@ -1,0 +1,9 @@
+14;O Processo;Franz Kafka;Companhia das Letras;10;2005;35,90;15
+21;Cem Anos de Solidão;Gabriel Garcia Marquez;Record;12;2010;45,80;12
+3;1984;George Orwell;Companhia das Letras;8;2017;39,90;25
+9;Crime e Castigo;Fiódor Dostoiévski;BestBolso;5;2003;49,90;10
+19;O Senhor dos Anéis;J.R.R. Tolkien;HarperCollins;3;1995;89,99;5
+6;O Estrangeiro;Albert Camus;Penguin;4;2008;29,99;18
+25;O Pequeno Príncipe;Antoine de Saint-Exupéry;Agir;20;2012;19,90;50
+2;Grande Sertão: Veredas;Guimarães Rosa;Nova Fronteira;7;1993;55,00;8
+12;O Grande Gatsby;F. Scott Fitzgerald;Penguin;6;2014;32,50;22
